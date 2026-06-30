@@ -1,0 +1,46 @@
+canonical_identifier: bkk:krp/KR4b0055/CHANT/v1
+canonical_location: https://kanripo.org/bkk/KR4b0055/CHANT/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 丘司空集二卷
+  identifiers:
+    krp: KR4b0055
+  tags:
+    kr-categories: KR4b
+    tls-dates: dat04500
+  source:
+    repository: tls-texts
+    path: data/tls/KR4b0055.xml
+  edition:
+    short: CHANT
+assets:
+  parts:
+  - {seq: 1, filename: KR4b0055_001-CHANT.yaml, hash: 'sha256:24f50d6c47a15e3bd91f10c1d7639a2dac8a2d0ddefca61b6ed8f526cabd7059'}
+  - {seq: 2, filename: KR4b0055_002-CHANT.yaml, hash: 'sha256:e8e46b7a8cbb7411274acd9f936228bfc4a09584f703c608c49afb5c8639529b'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR4b0055_001-CHANT.markers.yaml, hash: 'sha256:2dbde31fc6b43c15e995f0703acd499fcbc00476e4b2d44ef4467da686dd81c5'}
+  - {seq: 2, role: markers, filename: assets/KR4b0055_002-CHANT.markers.yaml, hash: 'sha256:9cd3d8196b6932a72af78d4ad90135d1cc1893d185f35336bf78ef789c140f97'}
+table_of_contents:
+- ref:
+    seq: 1
+    marker_id: KR4b0055_CHANT_001-1a.1-h
+    span:
+    - body
+    - 0
+    - 846
+  label: 卷一
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4b0055_CHANT_002-1a.1-h
+    span:
+    - body
+    - 0
+    - 1957
+  label: 卷二
+  type: section
+  level: 1
+hash: sha256:9632db46749db13eb8238616cca7b951f364ee09cde9eaaeec5ec2fb8f2744dc
